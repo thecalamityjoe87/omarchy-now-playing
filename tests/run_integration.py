@@ -26,7 +26,7 @@ with tempfile.TemporaryDirectory(prefix='audio control %-tests-') as folder:
     shutil.copy2(ROOT / 'tests/fixtures/cover.jpg', config / 'cover.jpg')
     for name in ('Ui', 'Commons'):
         shutil.copytree(Path('/usr/share/omarchy/shell') / name, config / name)
-    for name in ('MusicWidget.qml', 'Playback.js', 'Service.qml', 'MediaModel.js'):
+    for name in ('MusicWidget.qml', 'MediaControl.qml', 'Visualizer.qml', 'cava.conf', 'Playback.js', 'Service.qml', 'MediaModel.js'):
         shutil.copy2(ROOT / name, config / name)
     shutil.copytree(ROOT / 'i18n', config / 'i18n')
     source = (ROOT / 'tests/integration/shell.qml').read_text()

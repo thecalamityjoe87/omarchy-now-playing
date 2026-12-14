@@ -3,10 +3,15 @@
   "nothingPlaying": "Nothing playing",
   "unknownArtist": "Unknown artist",
   "startMusic": "Start music in your player",
-  "music": "Music",
+  "music": "Now Playing",
   "previous": "Previous / restart",
   "pause": "Pause",
   "play": "Play",
   "next": "Next track",
-  "mediaSource": "Media source"
+  "mediaSource": "Media source",
+  "shuffleOn": "Shuffle: on",
+  "shuffleOff": "Shuffle: off",
+  "repeatAll": "Repeat: all",
+  "repeatOne": "Repeat: one track",
+  "repeatOff": "Repeat: off"
 }

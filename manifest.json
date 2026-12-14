@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "id": "wfo.media",
-  "name": "Music",
-  "version": "1.0.1",
-  "author": "wfo",
-  "description": "A themed music button with album art and playback controls",
+  "id": "thecalamityjoe87.now-playing",
+  "name": "Now Playing",
+  "version": "2.0.0",
+  "author": "thecalamityjoe87",
+  "description": "Now playing in the bar: cover art, visualizer, seekable track bar and full playback controls",
   "kinds": [
     "service",
     "bar-widget"
@@ -15,8 +15,8 @@
     "barWidget": "MusicWidget.qml"
   },
   "barWidget": {
-    "displayName": "Music",
-    "description": "Click for album art, track details and playback controls",
+    "displayName": "Now Playing",
+    "description": "Click for cover art, a visualizer, the track bar and playback controls",
     "category": "Media",
     "allowMultiple": false,
     "defaultSection": "center"

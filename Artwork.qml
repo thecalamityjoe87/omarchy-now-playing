@@ -16,7 +16,12 @@ Item {
     discarded = true
     debounce.stop()
     if (reader.running) reader.signal(9)
-    else if (Artwork.localSource(url)) debounce.restart()
+    // Remote art (e.g. Spotify's https://i.scdn.co/...) is loaded by Qt directly.
+    if (/^https:\/\/[^\s\\\x00-\x1f\x7f]+$/i.test(url) && url.length <= 16384) {
+      source = url
+      return
+    }
+    if (!reader.running && Artwork.localSource(url)) debounce.restart()
   }
   onUrlChanged: refresh()
   Component.onCompleted: refresh()
